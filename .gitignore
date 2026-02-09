@@ -1,0 +1,10 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.streamlit/secrets.toml
+.DS_Store
+historical_data_2023/
+historical_data_2024/
+historical_data_2025/
+*.html
